@@ -36,6 +36,11 @@ app.post('/create-post', upload.single("image"), async (req, res) => {
 
 
 
+
+
+
+
+
 app.get('/posts', async (req, res) => {
     const posts = await postmodel.find()
 
@@ -55,4 +60,4 @@ app.get('/', (req, res) => {
 app.listen(port, () => {
     console.log("server is runnig", port);
 
-})
+})
