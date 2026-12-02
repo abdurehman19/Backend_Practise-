@@ -35,17 +35,11 @@ app.post('/create-post', upload.single("image"), async (req, res) => {
 })
 
 
-
-
-
-
-
-
 app.get('/posts', async (req, res) => {
     const posts = await postmodel.find()
 
     return res.status(200).json({
-        message:"Posts fatch successfully",
+        message: "Posts fatch successfully",
         posts
     })
 })
