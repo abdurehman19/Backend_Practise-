@@ -9,3 +9,4 @@ const postSchema = new mongoose.Schema({
 const postmodel = mongoose.model('post',postSchema)
 
 module.exports= postmodel
+
